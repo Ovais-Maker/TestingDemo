@@ -173,7 +173,7 @@ This project demonstrates:
 
 ## Author
 
-OVAIS SALAHUDDIN PATEL
-**Ovais Patel**
+
+**Ovais Salahuddin Patel**
 
 GitHub: https://github.com/Ovais-Maker
